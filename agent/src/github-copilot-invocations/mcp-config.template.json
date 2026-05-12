@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Dataverse": {
+      "url": "${DATAVERSE_URL}/api/mcp",
+      "type": "http"
+    }
+  }
+}

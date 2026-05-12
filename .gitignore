@@ -1,0 +1,35 @@
+# Secrets
+.env
+*.env.local
+*_mcp_token_cache.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# azd / Foundry (when we scaffold Phase 2)
+.azure/
+
+# Session debug artifacts (do not commit)
+agent/invoke-*.log
+agent/expense-payload.json
+agent/ping.json
+**/main.py.bak
+**/main.py.responses.bak
+**/test-payload.json
+**/local_auth_test.py
+*.log

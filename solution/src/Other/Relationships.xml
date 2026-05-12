@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_zava_expense" />
+  <EntityRelationship Name="business_unit_zava_failedexpense" />
+  <EntityRelationship Name="lk_zava_expense_createdby" />
+  <EntityRelationship Name="lk_zava_expense_modifiedby" />
+  <EntityRelationship Name="lk_zava_failedexpense_createdby" />
+  <EntityRelationship Name="lk_zava_failedexpense_modifiedby" />
+  <EntityRelationship Name="owner_zava_expense" />
+  <EntityRelationship Name="owner_zava_failedexpense" />
+  <EntityRelationship Name="team_zava_expense" />
+  <EntityRelationship Name="team_zava_failedexpense" />
+  <EntityRelationship Name="user_zava_expense" />
+  <EntityRelationship Name="user_zava_failedexpense" />
+</EntityRelationships>

@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/microsoft/AgentSchema/refs/heads/main/schemas/v1.0/ContainerAgent.yaml
+
+kind: hosted
+name: github-copilot-invocations
+description: |
+    A getting-started agent that uses the GitHub Copilot SDK (CopilotClient) with the azure-ai-agentserver-invocations protocol, streaming raw session events as Server-Sent Events (SSE).
+metadata:
+    tags:
+        - AI Agent Hosting
+        - GitHub Copilot SDK
+        - Invocations Protocol
+        - Bring Your Own
+protocols:
+    - protocol: invocations
+      version: 1.0.0
+resources:
+    cpu: "1"
+    memory: 2Gi
+environment_variables:
+    - name: GITHUB_TOKEN
+      value: ${GITHUB_TOKEN}
+    - name: DATAVERSE_URL
+      value: ${DATAVERSE_URL}
+    - name: AZURE_TENANT_ID
+      value: ${AZURE_TENANT_ID}
+    - name: AZURE_CLIENT_ID
+      value: ${AZURE_CLIENT_ID}
+    - name: AZURE_CLIENT_SECRET
+      value: ${AZURE_CLIENT_SECRET}
+    - name: TEAMS_WEBHOOK_URL
+      value: ${TEAMS_WEBHOOK_URL}

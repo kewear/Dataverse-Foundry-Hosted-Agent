@@ -1,0 +1,7 @@
+github-copilot-sdk>=0.2.0
+
+azure-ai-agentserver-invocations>=1.0.0b2
+
+# Dataverse pipeline deps — Copilot uses these when processing CSVs.
+pandas>=2.2
+requests>=2.32

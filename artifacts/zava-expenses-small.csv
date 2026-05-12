@@ -1,0 +1,31 @@
+ExpenseID,EmployeeName,Department,Category,Description,Amount,Currency,SubmittedDate,ReceiptAttached,ManagerApprover
+EXP-1001,Lina Vasquez,Sales,Travel,Flight to Chicago for client meeting,487.5,USD,2026-01-05,Yes,Marcus Chen
+EXP-1002,Lina Vasquez,Sales,Meals,Client dinner at Nobu,212,USD,2026-01-05,Yes,Marcus Chen
+EXP-1003,James Okonkwo,Engineering,Software,GitHub Copilot Business license (annual),228,USD,2026-01-06,Yes,Priya Sharma
+EXP-1004,Sofia Andersson,Marketing,Travel,Uber rides during NYC campaign shoot,134.75,USD,2026-01-07,Yes,Tom Bradley
+EXP-1005,Raj Patel,Finance,Office Supplies,Ergonomic keyboard and mouse,189.99,USD,2026-01-08,Yes,Diana Ross
+EXP-1006,Emily Chang,HR,Training,Leadership workshop registration,750,USD,2026-01-09,Yes,Carlos Mendez
+EXP-1007,James Okonkwo,Engineering,Equipment,4K external monitor,549,USD,2026-01-10,Yes,Priya Sharma
+EXP-1008,Marcus Chen,Sales,Meals,Team lunch — quarterly kickoff,97.3,USD,2026-01-10,Yes,Tom Bradley
+EXP-1009,Aisha Mohammed,Engineering,Software,JetBrains IntelliJ license,179,USD,2026-01-12,Yes,Priya Sharma
+EXP-1010,Lina Vasquez,Sales,Travel,Hotel — 2 nights in Chicago,412,USD,2026-01-12,Yes,Marcus Chen
+EXP-1011,Tom Bradley,Marketing,Travel,Flight to London for partner summit,1245,USD,2026-01-14,Yes,Diana Ross
+EXP-1012,Sofia Andersson,Marketing,Meals,Lunch with agency partners,78.5,USD,2026-01-15,Yes,Tom Bradley
+EXP-1013,Carlos Mendez,HR,Office Supplies,Printer toner cartridges (3-pack),64.99,USD,2026-01-15,Yes,Diana Ross
+EXP-1014,Raj Patel,Finance,Training,Excel advanced analytics course,299,USD,2026-01-16,Yes,Diana Ross
+EXP-1015,James Okonkwo,Engineering,Meals,Team dinner after hackathon,165,USD,2026-01-17,Yes,Priya Sharma
+EXP-1016,Emily Chang,HR,Travel,Train to Boston for recruiting fair,89,USD,2026-01-17,Yes,Carlos Mendez
+EXP-1017,Aisha Mohammed,Engineering,Equipment,USB-C docking station,179.99,USD,2026-01-19,Yes,Priya Sharma
+EXP-1018,Lina Vasquez,Sales,Meals,Coffee with prospect — downtown,23.4,USD,2026-01-20,Yes,Marcus Chen
+EXP-1019,Marcus Chen,Sales,Travel,Rental car — Dallas trip,276,USD,2026-01-21,Yes,Tom Bradley
+EXP-1020,Sofia Andersson,Marketing,Software,Canva Pro subscription (annual),119.99,USD,2026-01-22,Yes,Tom Bradley
+EXP-1021,Raj Patel,Finance,Meals,Working lunch with auditors,56.75,USD,2026-01-22,Yes,Diana Ross
+EXP-1022,Tom Bradley,Marketing,Meals,Client dinner in London,187,GBP,2026-01-23,Yes,Diana Ross
+EXP-1023,James Okonkwo,Engineering,Software,Docker Desktop Business license,252,USD,2026-01-24,Yes,Priya Sharma
+EXP-1024,Emily Chang,HR,Office Supplies,Sticky notes and whiteboard markers,32.15,USD,2026-01-24,No,Carlos Mendez
+EXP-1025,Lina Vasquez,Sales,Travel,Parking at O'Hare airport,78,USD,2026-01-25,Yes,Marcus Chen
+EXP-1026,Carlos Mendez,HR,Training,Conflict resolution certification,425,USD,2026-01-26,Yes,Diana Ross
+EXP-1027,Aisha Mohammed,Engineering,Travel,Flight to Seattle for team offsite,367,USD,2026-01-27,Yes,Priya Sharma
+EXP-1028,Marcus Chen,Sales,Meals,Prospect dinner — steakhouse,198,USD,2026-01-28,Yes,Tom Bradley
+EXP-1029,Sofia Andersson,Marketing,Equipment,Ring light for video content,89.99,USD,2026-01-29,Yes,Tom Bradley
+EXP-1030,Raj Patel,Finance,Office Supplies,Calculator and desk organizer,47.5,USD,2026-01-30,Yes,Diana Ross
